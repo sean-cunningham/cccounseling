@@ -54,7 +54,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online anxiety therapy for adults in North Carolina. Support for worry, overthinking, restlessness, trouble sleeping, panic, social anxiety, and avoidance, with licensed clinicians matched to your needs.",
     heroHeading: "Anxiety therapy for a mind that will not slow down.",
     heroIntro:
-      "Therapy for adults across North Carolina who are tired of constant worry, overthinking, restlessness, sleepless nights, panic, and the pressure to stay in control of everything. Most sessions are online through secure telehealth.",
+      "Therapy for adults across North Carolina who are tired of constant worry, overthinking, restlessness, sleepless nights, panic, and the pressure to stay in control of everything. Sessions are currently online through secure telehealth.",
     heroImage: "/images/anxiety-therapy-hero.jpg",
     heroImageAlt:
       "A woman stands by a bright window holding a warm mug with both hands, eyes closed, taking a slow, calming breath.",
@@ -111,7 +111,7 @@ export const SPECIALTIES: Specialty[] = [
       },
       {
         q: "Can anxiety therapy be done online?",
-        a: "Yes. Most TrueBridge sessions take place through a secure telehealth platform, and online therapy for anxiety is well supported by research. Depending on scheduling and clinician availability, in-person sessions may sometimes be possible in the Cary and Raleigh area.",
+        a: "Yes. TrueBridge sessions take place through a secure telehealth platform, and online therapy for anxiety is well supported by research.",
       },
       {
         q: "How long does therapy for anxiety take?",
@@ -129,7 +129,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online depression therapy for adults in North Carolina. Support for low mood, loss of motivation, emotional heaviness, and disconnection, with licensed clinicians matched to your needs.",
     heroHeading: "Depression therapy for when everything feels heavier than it should.",
     heroIntro:
-      "Therapy for adults across North Carolina living with low mood, lost motivation, emotional numbness, and disconnection from the people and things that used to matter. Most sessions are online through secure telehealth.",
+      "Therapy for adults across North Carolina living with low mood, lost motivation, emotional numbness, and disconnection from the people and things that used to matter. Sessions are currently online through secure telehealth.",
     heroImage: "/images/depression-therapy-hero.jpg",
     heroImageAlt:
       "A man gently opens linen curtains as warm morning light fills a quiet, calm room.",
@@ -204,7 +204,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online trauma therapy for adults in North Carolina. Support for PTSD, painful past experiences, triggers, and nervous system overwhelm, at a pace that feels safe.",
     heroHeading: "Trauma therapy that moves at a pace you can trust.",
     heroIntro:
-      "Therapy for adults across North Carolina carrying painful experiences that still shape daily life through triggers, feeling on high alert, numbness, avoidance, or relationship patterns. Most sessions are online through secure telehealth.",
+      "Therapy for adults across North Carolina carrying painful experiences that still shape daily life through triggers, feeling on high alert, numbness, avoidance, or relationship patterns. Sessions are currently online through secure telehealth.",
     heroImage: "/images/trauma-therapy-hero.jpg",
     heroImageAlt:
       "A woman wrapped in a soft knit blanket sits in an armchair by a window, looking out with a calm, grounded expression.",
@@ -261,7 +261,7 @@ export const SPECIALTIES: Specialty[] = [
       },
       {
         q: "Can trauma therapy be done online?",
-        a: "Yes. Many clients find online trauma therapy effective and appreciate being in their own space during sessions. Your therapist will also help you plan for grounding and support around sessions. Depending on scheduling and clinician availability, in-person sessions may sometimes be possible in the Cary and Raleigh area.",
+        a: "Yes. Many clients find online trauma therapy effective and appreciate being in their own space during sessions. Your therapist will also help you plan for grounding and support around sessions.",
       },
       {
         q: "What if I'm not sure my experience was \"bad enough\"?",
@@ -279,7 +279,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online therapy for stress and burnout for adults in North Carolina. Support for chronic pressure, work stress, caregiving strain, and emotional exhaustion.",
     heroHeading: "Therapy for stress and burnout, before running on empty becomes normal.",
     heroIntro:
-      "Therapy for adults across North Carolina dealing with chronic pressure, work stress, caregiving strain, and the exhaustion of holding everything together. Most sessions are online through secure telehealth.",
+      "Therapy for adults across North Carolina dealing with chronic pressure, work stress, caregiving strain, and the exhaustion of holding everything together. Sessions are currently online through secure telehealth.",
     heroImage: "/images/stress-burnout-therapy-hero.jpg",
     heroImageAlt:
       "A man rests on a porch step with his eyes closed and a closed laptop beside him, shoulders relaxed among green trees.",
@@ -353,7 +353,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online therapy for women in North Carolina navigating pregnancy, trying to conceive, infertility, postpartum anxiety and depression, early parenting, loss, and the physical, emotional, and identity shifts of this season.",
     heroHeading: "Therapy for the seasons of womanhood no one prepares you for.",
     heroIntro:
-      "Support for women across North Carolina moving through pregnancy, trying to conceive, infertility, loss, postpartum changes, and the physical, emotional, and identity shifts that can leave you feeling unlike yourself. Most sessions are online through secure telehealth.",
+      "Support for women across North Carolina moving through pregnancy, trying to conceive, infertility, loss, postpartum changes, and the physical, emotional, and identity shifts that can leave you feeling unlike yourself. Sessions are currently online through secure telehealth.",
     heroImage: "/images/perinatal-postpartum-therapy-hero.jpg",
     heroImageAlt:
       "A woman sits on a window seat in soft light with a hand resting gently over her heart, looking out the window with a tender, hopeful expression.",
@@ -428,7 +428,7 @@ export const SPECIALTIES: Specialty[] = [
       "Online therapy for grief and for life transitions for adults in North Carolina. Support after loss, and separate support through divorce, career change, parenthood, moves, and new seasons of life.",
     heroHeading: "Therapy for grief, and for the seasons that change everything.",
     heroIntro:
-      "Therapy for adults across North Carolina who need support after a loss, or who are navigating a major life transition such as divorce, career change, parenthood, retirement, or a move. These are different reasons to come to therapy, and both are welcome here. Most sessions are online through secure telehealth.",
+      "Therapy for adults across North Carolina who need support after a loss, or who are navigating a major life transition such as divorce, career change, parenthood, retirement, or a move. These are different reasons to come to therapy, and both are welcome here. Sessions are currently online through secure telehealth.",
     heroImage: "/images/grief-life-transitions-therapy-hero.jpg",
     heroImageAlt:
       "An older woman walks slowly along a quiet tree-lined path in soft golden light, looking peacefully toward the trees.",
