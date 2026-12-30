@@ -5,12 +5,12 @@ import RecognitionGrid from "@/components/patterns/RecognitionGrid.astro";
 
 const pageTitle = "Insurance & Rates for Therapy in North Carolina | TrueBridge";
 const description =
-  "TrueBridge is in-network with Aetna for therapy in North Carolina. Learn about insurance options, private-pay rates, and what to expect before your first session.";
+  "TrueBridge participates with Aetna for therapy in North Carolina. Learn about insurance options, private-pay rates, and what to expect before your first session.";
 
 const costItems = [
   {
-    title: "In-network with Aetna",
-    body: "TrueBridge is in-network with Aetna. When you reach out, we will confirm your specific plan, clinician match, and expected out-of-pocket cost before the first session.",
+    title: "Insurance participation",
+    body: "We participate with Aetna. We confirm your plan, clinician match, and expected costs before your first session.",
   },
   {
     title: "Confirmed before you begin",
@@ -18,7 +18,7 @@ const costItems = [
   },
   {
     title: "Private-pay rates",
-    body: "TrueBridge has one private-pay fee schedule for evaluations and sessions. Insurance out-of-pocket costs are separate and are confirmed before the first session.",
+    body: "Private-pay rates shown below apply to eligible self-pay services. If you use insurance, your cost depends on your plan.",
   },
   {
     title: "Questions before scheduling",
@@ -39,9 +39,8 @@ const costItems = [
           Insurance & rates
         </h1>
         <p class="text-lg leading-relaxed text-muted md:text-xl">
-          Looking for online therapy in North Carolina and wondering how insurance or private-pay may apply? TrueBridge
-          is in-network with Aetna. Before care begins, we will help you confirm coverage for your clinician match,
-          expected costs, and next steps.
+          Looking for online therapy in North Carolina? We participate with Aetna.
+          Before care begins, we will help you confirm coverage for your clinician match and expected costs.
         </p>
         <a
           href="/contact-get-started"
@@ -60,7 +59,7 @@ const costItems = [
       items={costItems}
     />
 
-    <!-- Section 3: In-network with Aetna -->
+    <!-- Section 3: Insurance participation -->
     <section class="bg-mist py-16 lg:py-24" aria-labelledby="participation-heading">
       <div class="mx-auto max-w-[900px] px-5 sm:px-6 lg:px-10">
         <div
@@ -70,11 +69,11 @@ const costItems = [
             id="participation-heading"
             class="mb-6 font-display text-4xl leading-[1.12] tracking-tight text-ink md:text-5xl"
           >
-            In-network with Aetna.
+            Insurance we accept
           </h2>
           <p class="mb-5 text-lg leading-relaxed text-muted md:text-xl">
-            TrueBridge is in-network with Aetna. Before your first session, we will confirm your specific plan benefits
-            and expected out-of-pocket costs with your clinician match.
+            Aetna, including eligible North Carolina State Health Plan coverage.
+            Participation varies by plan, clinician, and service. We verify expected benefits before your first session; verification is not a guarantee of payment.
           </p>
           <p class="text-lg leading-relaxed text-muted md:text-xl">
             If you have a different plan, reach out anyway. We can explain what options apply, including private-pay
@@ -94,8 +93,7 @@ const costItems = [
           Private-pay rates
         </h2>
         <p class="mb-12 text-lg leading-relaxed text-muted md:text-xl">
-          If you are paying out of pocket, these are our standard session rates. If insurance applies to your care, your
-          out-of-pocket cost depends on your plan, and we will confirm it with you before your first session.
+          These are the rates for eligible private-pay services. If you use insurance, your out-of-pocket cost depends on your plan and benefits.
         </p>
 
         <div
@@ -110,26 +108,20 @@ const costItems = [
           <div
             class="grid grid-cols-1 items-center gap-2 border-t border-sand/70 px-8 py-6 md:grid-cols-[1fr_auto]"
           >
-            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Individual evaluation</p>
+            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Initial individual evaluation</p>
             <p class="text-lg font-semibold text-ink md:text-xl">$225 per session</p>
           </div>
           <div
             class="grid grid-cols-1 items-center gap-2 border-t border-sand/70 px-8 py-6 md:grid-cols-[1fr_auto]"
           >
-            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Individual therapy</p>
+            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Individual therapy (60 minutes)</p>
             <p class="text-lg font-semibold text-ink md:text-xl">$175 per session</p>
           </div>
           <div
             class="grid grid-cols-1 items-center gap-2 border-t border-sand/70 px-8 py-6 md:grid-cols-[1fr_auto]"
           >
-            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Couples evaluation</p>
-            <p class="text-lg font-semibold text-ink md:text-xl">$275 per session</p>
-          </div>
-          <div
-            class="grid grid-cols-1 items-center gap-2 border-t border-sand/70 px-8 py-6 md:grid-cols-[1fr_auto]"
-          >
-            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Couples therapy</p>
-            <p class="text-lg font-semibold text-ink md:text-xl">$225 per session</p>
+            <p class="font-display text-2xl leading-snug tracking-tight text-ink">Couples counseling</p>
+            <p class="text-lg font-semibold text-ink md:text-xl">$200 per session</p>
           </div>
         </div>
 

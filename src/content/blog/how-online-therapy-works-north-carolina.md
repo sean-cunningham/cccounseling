@@ -20,7 +20,7 @@ When you are choosing a practice, it is reasonable to ask:
 - Will sessions be held while you are physically in North Carolina?
 - What platform do they use for secure video sessions?
 
-TrueBridge provides therapy for adults across North Carolina primarily through telehealth, with licensed clinicians matched to your needs when possible. Depending on scheduling and clinician availability, limited in-person options may sometimes be available in the Cary and Raleigh area.
+TrueBridge provides online therapy for adults across North Carolina, with licensed clinicians matched to your needs when possible.
 
 ## What an online therapy session usually looks like
 
@@ -31,7 +31,7 @@ Most virtual sessions follow a familiar therapy rhythm:
 3. **You work together** on understanding patterns, practicing skills, processing emotions, or navigating a specific situation.
 4. **You leave with a clearer next step**—even if that next step is simply noticing something differently before you meet again.
 
-Sessions for individual therapy are commonly about 50 minutes once care is underway. An initial evaluation may be longer when a clinician needs more time to understand your history and goals. Your clinician will explain timing and format before you begin.
+Our standard individual therapy appointment is scheduled for 60 minutes. Your clinician will discuss the timing and format appropriate to your care before you begin.
 
 ## Technology and privacy basics
 
@@ -50,7 +50,7 @@ If technology fails mid-session, clinicians usually have a backup plan (for exam
 
 Many people wonder whether virtual care “counts” the same as sitting in an office. For a large number of adults, online therapy can be just as effective for common concerns such as anxiety, depression, stress, relationship patterns, grief, and life transitions—especially when the clinician fit is strong and sessions are consistent.
 
-In-person care can still be a better fit for some people or situations. TrueBridge is primarily telehealth-first statewide, with select in-person availability when scheduling allows. If you are unsure which format is right, say so when you reach out; we can help you think it through.
+In-person care can still be a better fit for some people or situations. TrueBridge currently offers telehealth statewide. If you are unsure which format is right, say so when you reach out; we can help you think it through.
 
 ## How insurance and cost fit in
 
